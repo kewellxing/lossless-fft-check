@@ -61,7 +61,13 @@ Summary: 2 file(s) — 1 Clean Lossless, 1 Suspect Transcode, 0 Inconclusive, 0 
 
 ## Install
 
-### Option 1: Download Prebuilt Universal Binary (`arm64` + `x86_64`)
+### Option 1: Homebrew (Recommended)
+
+```bash
+brew install kewellxing/tap/lossless-fft-check
+```
+
+### Option 2: Download Prebuilt Universal Binary (`arm64` + `x86_64`)
 
 Grab `lossless-fft-check-1.0.0-macos-universal.tar.gz` from [Releases](https://github.com/kewellxing/lossless-fft-check/releases/latest):
 
@@ -71,7 +77,7 @@ chmod +x lossless-fft-check
 ./lossless-fft-check track.flac
 ```
 
-### Option 2: Build from Source (Swift 5.9+, macOS 13+)
+### Option 3: Build from Source (Swift 5.9+, macOS 13+)
 
 ```bash
 git clone https://github.com/kewellxing/lossless-fft-check.git
