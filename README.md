@@ -1,6 +1,6 @@
 # lossless-fft-check
 
-**A fast, zero-dependency macOS CLI using Apple Accelerate (`vDSP`) 16K Blackman-Harris FFT to audit lossless audio files (FLAC, WAV, AIFF, ALAC) for lossy transcodes — right in your terminal.**
+**Detect fake lossless FLAC, WAV, AIFF, and ALAC files on macOS with a fast, zero-dependency 16K FFT spectral audit — entirely in your terminal.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-35c48c?style=flat-square)](LICENSE)
 [![macOS 13+](https://img.shields.io/badge/macOS-13.0%2B_(Universal)-1f2428?style=flat-square&logo=apple&logoColor=white)](https://github.com/kewellxing/lossless-fft-check/releases/latest)
@@ -116,7 +116,7 @@ Spectral inspection is a **heuristic indicator**, not an infallible proof of pro
 
 ## Related Projects
 
-- **[mac-dac-probe](https://github.com/kewellxing/mac-dac-probe)** — Companion open-source macOS CLI to inspect USB DAC native hardware sample rates, physical integer PCM formats, DoP v1.1 capability, and Core Audio Hog Mode.
+- **[HIFI X DAC Bench](https://github.com/kewellxing/hifi-x-dac-bench)** — Free macOS USB DAC checkup for sample-rate switching, Hog Mode access, USB stability, and compatibility reports.
 - **[HIFI X Player](https://github.com/kewellxing/hifi-x-player)** ([www.hifixplayer.com](https://www.hifixplayer.com/)) — Full visual bit-perfect local Hi-Fi music player for macOS featuring GUI batch 16K FFT album auditing, 2× Retina PNG Audit & Signal Path Share Cards, Core Audio Hog Mode, native APE/FLAC/DSD (DoP v1.1), and 6 skins.
 
 ## License
