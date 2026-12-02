@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run SwiftPM Unit Tests
+        run: swift test
+      - name: Build Release Binary
+        run: swift build -c release
+      - name: Smoke Test CLI Version
+        run: .build/release/lossless-fft-check --version
