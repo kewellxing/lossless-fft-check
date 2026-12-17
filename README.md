@@ -7,6 +7,9 @@
 [![Release v2.0.0](https://img.shields.io/badge/Release-v2.0.0_Universal-d4a259?style=flat-square)](https://github.com/kewellxing/lossless-fft-check/releases/latest)
 [![macOS 13+](https://img.shields.io/badge/macOS-13.0%2B_(Universal)-1f2428?style=flat-square&logo=apple&logoColor=white)](https://github.com/kewellxing/lossless-fft-check/releases/latest)
 [![Swift 5.9](https://img.shields.io/badge/Swift-5.9-F05138?style=flat-square&logo=swift&logoColor=white)](Package.swift)
+[![Web Version](https://img.shields.io/badge/Web_Lab-Try_16K_FFT_Online-68d4e8?style=flat-square)](https://www.hifixplayer.com/studio#inspector)
+
+> **Online Web Version (No Install Required):** Want to check a single FLAC/WAV right in your browser (100% local, zero upload) and export a shareable PNG audit card? Try **[HIFI X Player Web Lab — 16K FFT Inspector](https://www.hifixplayer.com/studio#inspector)**.
 
 ---
 
